@@ -1,0 +1,4 @@
+[2026-07-07T11:25:51.309832Z] [FORSAKEN] [7172_1] [pyflowTaskWrapper:CallGenome+compressSegmentOutput_chromId_016_17_0000] [wrapperSignal] wrapperStart
+[2026-07-07T11:25:51.321363Z] [FORSAKEN] [7172_1] [pyflowTaskWrapper:CallGenome+compressSegmentOutput_chromId_016_17_0000] [wrapperSignal] taskStart
+[2026-07-07T11:25:51.339107Z] [FORSAKEN] [7172_1] [pyflowTaskWrapper:CallGenome+compressSegmentOutput_chromId_016_17_0000] [wrapperSignal] taskExitCode 0
+[2026-07-07T11:25:51.341270Z] [FORSAKEN] [7172_1] [pyflowTaskWrapper:CallGenome+compressSegmentOutput_chromId_016_17_0000] [wrapperSignal] taskElapsedSec 0

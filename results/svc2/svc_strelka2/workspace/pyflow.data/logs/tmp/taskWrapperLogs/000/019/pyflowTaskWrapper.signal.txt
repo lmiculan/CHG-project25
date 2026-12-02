@@ -1,0 +1,4 @@
+[2026-07-07T11:24:07.567876Z] [FORSAKEN] [7172_1] [pyflowTaskWrapper:CallGenome+callGenomeSegment_chromId_014_15_0008] [wrapperSignal] wrapperStart
+[2026-07-07T11:24:07.586423Z] [FORSAKEN] [7172_1] [pyflowTaskWrapper:CallGenome+callGenomeSegment_chromId_014_15_0008] [wrapperSignal] taskStart
+[2026-07-07T11:24:23.319103Z] [FORSAKEN] [7172_1] [pyflowTaskWrapper:CallGenome+callGenomeSegment_chromId_014_15_0008] [wrapperSignal] taskExitCode 0
+[2026-07-07T11:24:23.321848Z] [FORSAKEN] [7172_1] [pyflowTaskWrapper:CallGenome+callGenomeSegment_chromId_014_15_0008] [wrapperSignal] taskElapsedSec 15

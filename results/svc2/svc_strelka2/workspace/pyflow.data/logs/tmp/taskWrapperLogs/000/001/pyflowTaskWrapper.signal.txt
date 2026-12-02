@@ -1,0 +1,4 @@
+[2026-07-07T11:23:02.020404Z] [FORSAKEN] [7172_1] [pyflowTaskWrapper:CallGenome+makeTmpDir] [wrapperSignal] wrapperStart
+[2026-07-07T11:23:02.046751Z] [FORSAKEN] [7172_1] [pyflowTaskWrapper:CallGenome+makeTmpDir] [wrapperSignal] taskStart
+[2026-07-07T11:23:02.056201Z] [FORSAKEN] [7172_1] [pyflowTaskWrapper:CallGenome+makeTmpDir] [wrapperSignal] taskExitCode 0
+[2026-07-07T11:23:02.058435Z] [FORSAKEN] [7172_1] [pyflowTaskWrapper:CallGenome+makeTmpDir] [wrapperSignal] taskElapsedSec 0

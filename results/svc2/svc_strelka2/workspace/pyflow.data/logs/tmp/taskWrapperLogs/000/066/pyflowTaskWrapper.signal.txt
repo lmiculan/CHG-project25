@@ -1,0 +1,4 @@
+[2026-07-07T11:25:51.389508Z] [FORSAKEN] [7172_1] [pyflowTaskWrapper:CallGenome+SNV_concat_vcf] [wrapperSignal] wrapperStart
+[2026-07-07T11:25:51.398171Z] [FORSAKEN] [7172_1] [pyflowTaskWrapper:CallGenome+SNV_concat_vcf] [wrapperSignal] taskStart
+[2026-07-07T11:25:51.411849Z] [FORSAKEN] [7172_1] [pyflowTaskWrapper:CallGenome+SNV_concat_vcf] [wrapperSignal] taskExitCode 0
+[2026-07-07T11:25:51.415640Z] [FORSAKEN] [7172_1] [pyflowTaskWrapper:CallGenome+SNV_concat_vcf] [wrapperSignal] taskElapsedSec 0

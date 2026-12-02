@@ -1,0 +1,4 @@
+[2026-07-07T11:25:51.391694Z] [FORSAKEN] [7172_1] [pyflowTaskWrapper:CallGenome+mergeRunStats] [wrapperSignal] wrapperStart
+[2026-07-07T11:25:51.404822Z] [FORSAKEN] [7172_1] [pyflowTaskWrapper:CallGenome+mergeRunStats] [wrapperSignal] taskStart
+[2026-07-07T11:25:51.437745Z] [FORSAKEN] [7172_1] [pyflowTaskWrapper:CallGenome+mergeRunStats] [wrapperSignal] taskExitCode 0
+[2026-07-07T11:25:51.440336Z] [FORSAKEN] [7172_1] [pyflowTaskWrapper:CallGenome+mergeRunStats] [wrapperSignal] taskElapsedSec 0

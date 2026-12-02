@@ -1,0 +1,4 @@
+[2026-07-07T11:25:51.506684Z] [FORSAKEN] [7172_1] [pyflowTaskWrapper:CallGenome+Indel_index_vcf] [wrapperSignal] wrapperStart
+[2026-07-07T11:25:51.529714Z] [FORSAKEN] [7172_1] [pyflowTaskWrapper:CallGenome+Indel_index_vcf] [wrapperSignal] taskStart
+[2026-07-07T11:25:51.542342Z] [FORSAKEN] [7172_1] [pyflowTaskWrapper:CallGenome+Indel_index_vcf] [wrapperSignal] taskExitCode 0
+[2026-07-07T11:25:51.545800Z] [FORSAKEN] [7172_1] [pyflowTaskWrapper:CallGenome+Indel_index_vcf] [wrapperSignal] taskElapsedSec 0
